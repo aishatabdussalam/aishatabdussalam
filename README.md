@@ -1,5 +1,5 @@
 ## Hello! 👋
-I am Aishat Abdussalam. I am a software developer and ui/ux designer. I am also a quantity Surveying student.
+I am Aishat Abdussalam. I am a software developer and ui/ux designer. I am also a Quantity Surveying student.
 
 ## Skills
 - Github
